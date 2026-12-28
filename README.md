@@ -13,12 +13,12 @@
 
 ## ⬇️ Download
 
-**[Download FreshKeep v4.0.2 APK](https://github.com/sojibcreates-maker/FreshKeep/releases/download/v4.0.2/FreshKeep-v4.0.2.apk)** (26.1 MB) — or see all [Releases](https://github.com/sojibcreates-maker/FreshKeep/releases).
+**[Download FreshKeep v4.0.3 APK](https://github.com/sojibcreates-maker/FreshKeep/releases/download/v4.0.3/FreshKeep-v4.0.3.apk)** (26.1 MB) — or see all [Releases](https://github.com/sojibcreates-maker/FreshKeep/releases).
 
 | | |
 |---|---|
 | Package | `com.freshkeep.app` |
-| Version | 4.0.2 (versionCode 6) |
+| Version | 4.0.3 (versionCode 7) |
 | Requires | Android 8.0 Oreo or newer (API 26+) |
 | Target | Android 15 (API 35) |
 | CPU | arm64-v8a (most phones from 2017 onward) |
@@ -29,9 +29,9 @@
 2. Open it. If asked, allow **Install unknown apps** for your browser or file manager.
 3. Tap **Install**, then open FreshKeep.
 
-> **Already on 4.0.1?** You don't need to download anything — FreshKeep offers 4.0.2 itself (or open **Developer → Check for updates**). It installs over 4.0.1 and keeps your data.
+> **Already on 4.0.1 or 4.0.2?** You don't need to download anything — FreshKeep offers 4.0.3 itself (or long-press the FreshKeep icon → **Check for updates**). It installs over your current version and keeps your data.
 >
-> **Upgrading from 4.0.0?** Versions from 4.0.1 on are signed with a new key, so Android won't install them over 4.0.0. **Uninstall FreshKeep 4.0.0 once**, then install 4.0.2. ⚠️ **Uninstalling deletes the food items and settings saved in 4.0.0.** This is a one-time step — later versions install over 4.0.1+ normally, and FreshKeep updates itself.
+> **Upgrading from 4.0.0?** Versions from 4.0.1 on are signed with a new key, so Android won't install them over 4.0.0. **Uninstall FreshKeep 4.0.0 once**, then install 4.0.3. ⚠️ **Uninstalling deletes the food items and settings saved in 4.0.0.** This is a one-time step — later versions install over 4.0.1+ normally, and FreshKeep updates itself.
 
 ---
 
@@ -77,10 +77,11 @@
 
 ### 🔄 Built-in auto-update
 - FreshKeep checks GitHub Releases for a new version (at most every 6 hours) and shows the release notes.
-- Tap **Update** to download and install it — no need to come back here. You can also check manually from the Developer page.
+- Tap **Update** to download and install it — no need to come back here. You can also check manually any time: **Settings → About & developer → Check for updates**.
 
 ### 👤 Developer page
-- Long-press the FreshKeep icon → **Developer** (or **Check for updates**).
+- Open **Settings → About & developer** (at the bottom of Settings): **Developer & updates**, **Check for updates** and **Support the developer**.
+- Long-press shortcuts still work too: long-press the FreshKeep icon → **Developer** (or **Check for updates**).
 - App version, a manual update check, **Support** buttons (Ko-fi, SupportKori), contact links and more apps by the developer.
 
 ### 🔒 Private by design
@@ -98,7 +99,7 @@ FreshKeep is free and made by one developer. If it helps you, you can buy me a c
 - Ko-fi: https://ko-fi.com/sojibhossain
 - SupportKori (বাংলাদেশ থেকে সাপোর্ট): https://www.supportkori.com/sojib
 
-অ্যাপটি ভালো লাগলে সাপোর্ট করুন — অ্যাপের **Developer** পেজেও এই দুটি বাটন আছে।
+অ্যাপটি ভালো লাগলে সাপোর্ট করুন — অ্যাপের **সেটিংস → অ্যাপ সম্পর্কে ও ডেভেলপার → সাপোর্ট করুন**-এ এই দুটি বাটন আছে। In the app: **Settings → About & developer → Support the developer**.
 
 ---
 
@@ -143,13 +144,13 @@ FreshKeep is free and made by one developer. If it helps you, you can buy me a c
 - **খরচ ও অপচয়ের হিসাব** — কতটা খেলেন, কতটা ফেলে দিলেন, কত টাকা বাঁচল
 - **প্রাইভেসি** — আপনার তালিকা ফোনেই থাকে
 - **বিল্ট-ইন আপডেট** — নতুন ভার্সন এলে অ্যাপ নিজেই জানাবে, এক চাপে আপডেট
-- **ডেভেলপার পেজ** — অ্যাপ আইকনে লং-প্রেস করে "Developer" — এখানে Ko-fi ও SupportKori সাপোর্ট বাটনও আছে
+- **ডেভেলপার পেজ** — **সেটিংস → অ্যাপ সম্পর্কে ও ডেভেলপার** (সেটিংসের একদম নিচে); অ্যাপ আইকনে লং-প্রেস করেও খোলা যায় — এখানে আপডেট চেক এবং Ko-fi ও SupportKori সাপোর্ট বাটনও আছে
 
-**ডাউনলোড:** [FreshKeep v4.0.2 APK](https://github.com/sojibcreates-maker/FreshKeep/releases/download/v4.0.2/FreshKeep-v4.0.2.apk) · Android 8.0 বা নতুন, ৬৪-বিট ফোন।
+**ডাউনলোড:** [FreshKeep v4.0.3 APK](https://github.com/sojibcreates-maker/FreshKeep/releases/download/v4.0.3/FreshKeep-v4.0.3.apk) · Android 8.0 বা নতুন, ৬৪-বিট ফোন।
 
-> **৪.০.১ ব্যবহার করছেন?** কিছু ডাউনলোড করতে হবে না — অ্যাপ নিজেই ৪.০.২ আপডেট দেখাবে, ডেটা থাকবে।
+> **৪.০.১ বা ৪.০.২ ব্যবহার করছেন?** কিছু ডাউনলোড করতে হবে না — অ্যাপ নিজেই ৪.০.৩ আপডেট দেখাবে, ডেটা থাকবে।
 >
-> **৪.০.০ থেকে আপগ্রেড?** ৪.০.১ থেকে নতুন কী দিয়ে সাইন করা, তাই একবার পুরনো FreshKeep ৪.০.০ আনইনস্টল করে তারপর ৪.০.২ ইনস্টল করুন। ⚠️ **আনইনস্টল করলে ৪.০.০-তে সেভ করা খাবারের তালিকা ও সেটিংস মুছে যাবে।** পরের আপডেটগুলো সরাসরি ওপরে ইনস্টল হবে।
+> **৪.০.০ থেকে আপগ্রেড?** ৪.০.১ থেকে নতুন কী দিয়ে সাইন করা, তাই একবার পুরনো FreshKeep ৪.০.০ আনইনস্টল করে তারপর ৪.০.৩ ইনস্টল করুন। ⚠️ **আনইনস্টল করলে ৪.০.০-তে সেভ করা খাবারের তালিকা ও সেটিংস মুছে যাবে।** পরের আপডেটগুলো সরাসরি ওপরে ইনস্টল হবে।
 
 ---
 
