@@ -13,12 +13,12 @@
 
 ## ⬇️ Download
 
-**[Download FreshKeep v4.0.0 APK](https://github.com/sojibcreates-maker/FreshKeep/releases/download/v4.0.0/FreshKeep-v4.0.0.apk)** (25.8 MB) — or see all [Releases](https://github.com/sojibcreates-maker/FreshKeep/releases).
+**[Download FreshKeep v4.0.1 APK](https://github.com/sojibcreates-maker/FreshKeep/releases/download/v4.0.1/FreshKeep-v4.0.1.apk)** (26.1 MB) — or see all [Releases](https://github.com/sojibcreates-maker/FreshKeep/releases).
 
 | | |
 |---|---|
 | Package | `com.freshkeep.app` |
-| Version | 4.0.0 (versionCode 4) |
+| Version | 4.0.1 (versionCode 5) |
 | Requires | Android 8.0 Oreo or newer (API 26+) |
 | Target | Android 15 (API 35) |
 | CPU | arm64-v8a (most phones from 2017 onward) |
@@ -28,6 +28,8 @@
 1. Download the APK on your Android phone.
 2. Open it. If asked, allow **Install unknown apps** for your browser or file manager.
 3. Tap **Install**, then open FreshKeep.
+
+> **Upgrading from 4.0.0?** Version 4.0.1 is signed with a new key, so Android won't install it over 4.0.0. **Uninstall FreshKeep 4.0.0 once**, then install 4.0.1. This is a one-time step — later versions install over 4.0.1 normally, and FreshKeep now updates itself.
 
 ---
 
@@ -71,6 +73,14 @@
 - Charts for the last 30 days and last 8 weeks.
 - Nutrition data from Open Food Facts.
 
+### 🔄 Built-in auto-update
+- FreshKeep checks GitHub Releases for a new version (at most every 6 hours) and shows the release notes.
+- Tap **Update** to download and install it — no need to come back here. You can also check manually from the Developer page.
+
+### 👤 Developer page
+- Long-press the FreshKeep icon → **Developer** (or **Check for updates**).
+- App version, a manual update check, contact links and more apps by the developer.
+
 ### 🔒 Private by design
 Scanning, date reading, categorisation and personalisation all run **on your device**. Gemini is optional and only used for chat and AI recipes with your own key.
 
@@ -85,6 +95,7 @@ Scanning, date reading, categorisation and personalisation all run **on your dev
 | Notifications | Expiry reminders |
 | Internet | Product lookup (Open Food Facts, UPCitemdb) and optional Gemini |
 | Run at startup | Keep daily reminders after a reboot |
+| Install apps | Install FreshKeep updates you choose to download (built-in updater) |
 
 ---
 
@@ -115,8 +126,12 @@ Scanning, date reading, categorisation and personalisation all run **on your dev
 - **এআই শেফ** — যে খাবারের মেয়াদ আগে শেষ হবে, সেটা দিয়ে রেসিপি ও ৭ দিনের মিল প্ল্যান
 - **খরচ ও অপচয়ের হিসাব** — কতটা খেলেন, কতটা ফেলে দিলেন, কত টাকা বাঁচল
 - **প্রাইভেসি** — আপনার তালিকা ফোনেই থাকে
+- **বিল্ট-ইন আপডেট** — নতুন ভার্সন এলে অ্যাপ নিজেই জানাবে, এক চাপে আপডেট
+- **ডেভেলপার পেজ** — অ্যাপ আইকনে লং-প্রেস করে "Developer"
 
-**ডাউনলোড:** [FreshKeep v4.0.0 APK](https://github.com/sojibcreates-maker/FreshKeep/releases/download/v4.0.0/FreshKeep-v4.0.0.apk) · Android 8.0 বা নতুন, ৬৪-বিট ফোন।
+**ডাউনলোড:** [FreshKeep v4.0.1 APK](https://github.com/sojibcreates-maker/FreshKeep/releases/download/v4.0.1/FreshKeep-v4.0.1.apk) · Android 8.0 বা নতুন, ৬৪-বিট ফোন।
+
+> **৪.০.০ থেকে আপগ্রেড?** ৪.০.১ নতুন কী দিয়ে সাইন করা, তাই একবার পুরনো FreshKeep আনইনস্টল করে তারপর ইনস্টল করুন। পরের আপডেটগুলো সরাসরি ওপরে ইনস্টল হবে।
 
 ---
 
@@ -126,7 +141,7 @@ Scanning, date reading, categorisation and personalisation all run **on your dev
 - Text recognition: Google ML Kit. On-device inference: TensorFlow Lite.
 
 ## 👤 Developer
-**Md Sojib Hossain** · [GitHub](https://github.com/sojibcreates-maker) · sojibnothing3a@gmail.com
+**Md Sojib Hossain** · Android developer from Bangladesh · [GitHub](https://github.com/sojibcreates-maker) · [Facebook](https://facebook.com/hossain.sojibs) · [Website](https://sojib.is-a.dev) · sojibnothing3a@gmail.com
 
 Other apps: [Veil VPN](https://github.com/sojibcreates-maker/VeilVPN) · [Meghghor](https://github.com/sojibcreates-maker/Meghghor) · [AgentHub](https://github.com/sojibcreates-maker/AgentHub) · [MatraKi Keyboard](https://github.com/sojibcreates-maker/MatraKi-Keyboard) · [Upohar Khata](https://github.com/sojibcreates-maker/upohar-khata)
 
