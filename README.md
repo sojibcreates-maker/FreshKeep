@@ -13,12 +13,12 @@
 
 ## ⬇️ Download
 
-**[Download FreshKeep v4.0.1 APK](https://github.com/sojibcreates-maker/FreshKeep/releases/download/v4.0.1/FreshKeep-v4.0.1.apk)** (26.1 MB) — or see all [Releases](https://github.com/sojibcreates-maker/FreshKeep/releases).
+**[Download FreshKeep v4.0.2 APK](https://github.com/sojibcreates-maker/FreshKeep/releases/download/v4.0.2/FreshKeep-v4.0.2.apk)** (26.1 MB) — or see all [Releases](https://github.com/sojibcreates-maker/FreshKeep/releases).
 
 | | |
 |---|---|
 | Package | `com.freshkeep.app` |
-| Version | 4.0.1 (versionCode 5) |
+| Version | 4.0.2 (versionCode 6) |
 | Requires | Android 8.0 Oreo or newer (API 26+) |
 | Target | Android 15 (API 35) |
 | CPU | arm64-v8a (most phones from 2017 onward) |
@@ -29,7 +29,9 @@
 2. Open it. If asked, allow **Install unknown apps** for your browser or file manager.
 3. Tap **Install**, then open FreshKeep.
 
-> **Upgrading from 4.0.0?** Version 4.0.1 is signed with a new key, so Android won't install it over 4.0.0. **Uninstall FreshKeep 4.0.0 once**, then install 4.0.1. This is a one-time step — later versions install over 4.0.1 normally, and FreshKeep now updates itself.
+> **Already on 4.0.1?** You don't need to download anything — FreshKeep offers 4.0.2 itself (or open **Developer → Check for updates**). It installs over 4.0.1 and keeps your data.
+>
+> **Upgrading from 4.0.0?** Versions from 4.0.1 on are signed with a new key, so Android won't install them over 4.0.0. **Uninstall FreshKeep 4.0.0 once**, then install 4.0.2. ⚠️ **Uninstalling deletes the food items and settings saved in 4.0.0.** This is a one-time step — later versions install over 4.0.1+ normally, and FreshKeep updates itself.
 
 ---
 
@@ -79,10 +81,24 @@
 
 ### 👤 Developer page
 - Long-press the FreshKeep icon → **Developer** (or **Check for updates**).
-- App version, a manual update check, contact links and more apps by the developer.
+- App version, a manual update check, **Support** buttons (Ko-fi, SupportKori), contact links and more apps by the developer.
 
 ### 🔒 Private by design
 Scanning, date reading, categorisation and personalisation all run **on your device**. Gemini is optional and only used for chat and AI recipes with your own key.
+
+---
+
+## ☕ Support
+
+FreshKeep is free and made by one developer. If it helps you, you can buy me a coffee — thank you!
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/sojibhossain)
+[![SupportKori](https://img.shields.io/badge/SupportKori-%E0%A6%B8%E0%A6%BE%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F%20%E0%A6%95%E0%A6%B0%E0%A7%81%E0%A6%A8-2E9E5B?logo=buymeacoffee&logoColor=white)](https://www.supportkori.com/sojib)
+
+- Ko-fi: https://ko-fi.com/sojibhossain
+- SupportKori (বাংলাদেশ থেকে সাপোর্ট): https://www.supportkori.com/sojib
+
+অ্যাপটি ভালো লাগলে সাপোর্ট করুন — অ্যাপের **Developer** পেজেও এই দুটি বাটন আছে।
 
 ---
 
@@ -127,11 +143,13 @@ Scanning, date reading, categorisation and personalisation all run **on your dev
 - **খরচ ও অপচয়ের হিসাব** — কতটা খেলেন, কতটা ফেলে দিলেন, কত টাকা বাঁচল
 - **প্রাইভেসি** — আপনার তালিকা ফোনেই থাকে
 - **বিল্ট-ইন আপডেট** — নতুন ভার্সন এলে অ্যাপ নিজেই জানাবে, এক চাপে আপডেট
-- **ডেভেলপার পেজ** — অ্যাপ আইকনে লং-প্রেস করে "Developer"
+- **ডেভেলপার পেজ** — অ্যাপ আইকনে লং-প্রেস করে "Developer" — এখানে Ko-fi ও SupportKori সাপোর্ট বাটনও আছে
 
-**ডাউনলোড:** [FreshKeep v4.0.1 APK](https://github.com/sojibcreates-maker/FreshKeep/releases/download/v4.0.1/FreshKeep-v4.0.1.apk) · Android 8.0 বা নতুন, ৬৪-বিট ফোন।
+**ডাউনলোড:** [FreshKeep v4.0.2 APK](https://github.com/sojibcreates-maker/FreshKeep/releases/download/v4.0.2/FreshKeep-v4.0.2.apk) · Android 8.0 বা নতুন, ৬৪-বিট ফোন।
 
-> **৪.০.০ থেকে আপগ্রেড?** ৪.০.১ নতুন কী দিয়ে সাইন করা, তাই একবার পুরনো FreshKeep আনইনস্টল করে তারপর ইনস্টল করুন। পরের আপডেটগুলো সরাসরি ওপরে ইনস্টল হবে।
+> **৪.০.১ ব্যবহার করছেন?** কিছু ডাউনলোড করতে হবে না — অ্যাপ নিজেই ৪.০.২ আপডেট দেখাবে, ডেটা থাকবে।
+>
+> **৪.০.০ থেকে আপগ্রেড?** ৪.০.১ থেকে নতুন কী দিয়ে সাইন করা, তাই একবার পুরনো FreshKeep ৪.০.০ আনইনস্টল করে তারপর ৪.০.২ ইনস্টল করুন। ⚠️ **আনইনস্টল করলে ৪.০.০-তে সেভ করা খাবারের তালিকা ও সেটিংস মুছে যাবে।** পরের আপডেটগুলো সরাসরি ওপরে ইনস্টল হবে।
 
 ---
 
